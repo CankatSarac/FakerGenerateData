@@ -1,43 +1,33 @@
 # FakerGenerateData
-Python Faker Package Create Random DataSet
-# Fake Datasets with Python Faker Library
 
-This project demonstrates the generation of fake datasets using the Python Faker library. It includes three different types of datasets: employee records, car park, and invoice. The datasets are entirely fictional and are intended for demonstration and testing purposes only.
+Generate fictional datasets with Python and the [Faker](https://faker.readthedocs.io/) library for demonstration, testing and learning.
 
 ## Datasets
 
-1. Employee Records Dataset
-2. Car Park Dataset
-3. Invoice Dataset
-
-## Python Scripts
-
-1. employee_records.py - Generates the employee records dataset.
-2. car_park.py - Generates the car park dataset.
-3. invoice.py - Generates the invoice dataset.
-
-## Sample Dataset Outputs (CSV format)
-
-1. employee_records_sample.csv - A sample employee records dataset output.
-2. car_park_sample.csv - A sample car park dataset output.
-3. invoice_sample.csv - A sample invoice dataset output.
+| Dataset | Generator notebook | Example CSV |
+| --- | --- | --- |
+| Employee records | [EmployeeFakerDataset.ipynb](EmployeeFakerDataset.ipynb) | [employee_records.csv](employee_records.csv) |
+| Car park | [car-park-dataset-generator.ipynb](car-park-dataset-generator.ipynb) | [car_park.csv](car_park.csv) |
+| Invoices | [invoices-dataset-generator.ipynb](invoices-dataset-generator.ipynb) | [invoices.csv](invoices.csv) |
 
 ## Usage
 
-1. Install the required Python libraries using pip:
+1. Clone the repository or download the notebook you want to run.
+2. In a Python environment, install Faker and Jupyter:
 
-pip install Faker
+   ```bash
+   python -m pip install Faker jupyter
+   ```
 
+3. Start Jupyter Notebook from the repository directory:
 
-2. Run the desired script to generate a dataset:
+   ```bash
+   jupyter notebook
+   ```
 
-python employee_records.py
-python car_park.py
-python invoice.py
-
-
-3. The output datasets will be saved in the current working directory as CSV files.
+4. Open the relevant `.ipynb` notebook and run its cells in order. Alternatively, open the notebook in Google Colab. Check the notebook for its dataset size and any additional dependencies.
+5. The repository includes example CSV files so you can explore the datasets without rerunning the generators. Regenerating a dataset may overwrite its existing CSV; keep a copy if needed.
 
 ## Note
 
-These datasets are entirely fictional and should not be used for any decision-making or analysis. They are suitable for demonstration, testing, or educational purposes only.
+These datasets are synthetic and intended for demonstration, testing and education only. Do not use them for real-world decisions or as evidence about actual people or organisations.
